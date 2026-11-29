@@ -1,0 +1,9 @@
+Rubik's Cube Solver — make.fun entry
+Copyright (c) 2026 the entry's author. MIT License (see LICENSE).
+
+Algorithm note: the solver implements Herbert Kociemba's two-phase algorithm, the published
+method the competition itself names (with min2phase, Cube Explorer, kociemba and cube20's
+optimal solver). All code in this repository — the cubie cube, the coordinate and table
+generation, and the search driver — was written from scratch for this entry; it is not a copy
+of any existing solver. The cube model follows the standard Kociemba facelet order and move
+definitions as the competition's kit defines them.
